@@ -1,0 +1,3 @@
+*.json
+signals.json
+!README.md
